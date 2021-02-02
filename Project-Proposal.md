@@ -1,3 +1,3 @@
-Project Proposal
+## Project Proposal
 
 Add text. 
