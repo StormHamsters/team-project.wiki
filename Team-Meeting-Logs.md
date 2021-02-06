@@ -2,6 +2,7 @@
 
 
 Duration: 1 Hour
+
 Attendance: All Team Members
 
 1. Discussed interests and ambitions with regard to the team project
