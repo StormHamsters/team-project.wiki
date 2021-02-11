@@ -1,3 +1,14 @@
+**2/11/2021**
+
+Duration: 45 mins
+
+Attendance: All team members
+
+1. Changed game type from "Text Adventure" to "Rogue-like"
+2. Changed technologies used from C# and .NET Framework to React and Web technologies
+3. Discussed how we are going to present these topics in the proposal presentation
+4. Decided who will be speaking on which section during the presentation
+
 **2/4/2021**
 
 
