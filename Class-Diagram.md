@@ -1,1 +1,1 @@
-[The class diagram from our Game App so far.](https://imgur.com/a/cQmDb6V)
+[Click here for our class diagram from our Game App so far.](https://imgur.com/a/cQmDb6V)
