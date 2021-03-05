@@ -1,2 +1,2 @@
 The class diagram for our Game App so far.
-![](https://imgur.com/a/cQmDb6V)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/cQmDb6V" data-context="false" ><a href="//imgur.com/a/cQmDb6V"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
